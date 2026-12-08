@@ -1,0 +1,19 @@
+# python-healthtech-sms-campaign
+
+> Python appointment reminder campaign with queued throughput and per-message SMS status.
+
+## What this repository proves
+
+User outcome: A typed appointment workflow that filters incomplete records, paces a batch through a queue, and reports each message status.
+Use case: healthtech-sms-campaign
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `from healthtech_sms import AppointmentNotification`
+
+Infrai capabilities used: sms.batch.send, sms.events, queue.publish_batch
+Runnable entry points: see README.md
+Verification sources: `test_healthtech_sms.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
